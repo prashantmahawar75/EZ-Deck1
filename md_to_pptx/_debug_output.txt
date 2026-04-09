@@ -1,0 +1,29 @@
+Traceback (most recent call last):
+  File "C:\Users\Dell\OneDrive\Desktop\EZ-Deck\md_to_pptx\_test_import.py", line 5, in <module>
+    from validator.pptx_validator import validate_presentation, ValidationResult
+  File "C:\Users\Dell\OneDrive\Desktop\EZ-Deck\md_to_pptx\validator\pptx_validator.py", line 141, in <module>
+    def _check_file_integrity(path: str, result: ValidationResult) -> Presentation | None:
+                                                                      ~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for |: 'function' and 'NoneType'
+Traceback (most recent call last):
+  File "C:\Users\Dell\OneDrive\Desktop\EZ-Deck\md_to_pptx\_test_import.py", line 5, in <module>
+    from validator.pptx_validator import validate_presentation, ValidationResult
+  File "C:\Users\Dell\OneDrive\Desktop\EZ-Deck\md_to_pptx\validator\pptx_validator.py", line 141, in <module>
+    def _check_file_integrity(path: str, result: ValidationResult) -> Presentation | None:
+                                                                      ~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for |: 'function' and 'NoneType'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Dell\OneDrive\Desktop\EZ-Deck\md_to_pptx\_test_import.py", line 14, in <module>
+    spec.loader.exec_module(mod)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\Dell\OneDrive\Desktop\EZ-Deck\md_to_pptx\validator/pptx_validator.py", line 141, in <module>
+    def _check_file_integrity(path: str, result: ValidationResult) -> Presentation | None:
+                                                                      ~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for |: 'function' and 'NoneType'
+
+---Full---

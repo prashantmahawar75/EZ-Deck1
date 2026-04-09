@@ -1,0 +1,114 @@
++-------------- >> MD to PPTX --------------+
+| EZ-Deck - Markdown to PowerPoint Pipeline |
+| Input:  demo_short.md                     |
+| Master: assets/slide_master.pptx          |
+| Target: 12 slides                         |
+| Mode:   Rule-based                        |
++-------------------------------------------+
+2026-04-09 12:35:13 [INFO] pipeline: ============================================================
+2026-04-09 12:35:13 [INFO] pipeline: PIPELINE START: demo_short.md
+2026-04-09 12:35:13 [INFO] pipeline: ============================================================
+2026-04-09 12:35:13 [DEBUG] parser.data_detector: High numeric density: 0.18 (2 numbers in 11 words)
+2026-04-09 12:35:13 [DEBUG] parser.md_parser: Skipping empty section: Team Offsite Agenda
+2026-04-09 12:35:13 [DEBUG] parser.md_parser: Skipping empty section: Key Topics
+2026-04-09 12:35:13 [DEBUG] parser.data_detector: High numeric density: 0.16 (5 numbers in 31 words)
+2026-04-09 12:35:13 [INFO] pipeline: Parsed: 7 sections, 168 words
+2026-04-09 12:35:13 [INFO] pipeline: Using rule-based fallback planner
+2026-04-09 12:35:13 [INFO] planner.fallback_planner: Fallback planner generated 12 slides
+2026-04-09 12:35:13 [INFO] pipeline: Slide plan: 12 slides
+2026-04-09 12:35:13 [INFO] builder.pptx_builder: Extracting style from master: assets/slide_master.pptx
+2026-04-09 12:35:13 [WARNING] builder.style_constants: Color extraction failed: 'Part' object has no attribute 'element'
+2026-04-09 12:35:13 [WARNING] builder.style_constants: Font extraction failed: 'Part' object has no attribute 'element'
+2026-04-09 12:35:13 [INFO] builder.style_constants: Master style: accent=2E86AB, font=Calibri, palette_size=8
+2026-04-09 12:35:13 [INFO] builder.layout_manager: Indexed 11 layouts from 1 slide master(s)
+2026-04-09 12:35:13 [DEBUG] builder.layout_manager:   Layout 0: 'Title Slide'
+2026-04-09 12:35:13 [DEBUG] builder.layout_manager:   Layout 1: 'Title and Content'
+2026-04-09 12:35:13 [DEBUG] builder.layout_manager:   Layout 2: 'Section Header'
+2026-04-09 12:35:13 [DEBUG] builder.layout_manager:   Layout 3: 'Two Content'
+2026-04-09 12:35:13 [DEBUG] builder.layout_manager:   Layout 4: 'Comparison'
+2026-04-09 12:35:13 [DEBUG] builder.layout_manager:   Layout 5: 'Title Only'
+2026-04-09 12:35:13 [DEBUG] builder.layout_manager:   Layout 6: 'Blank'
+2026-04-09 12:35:13 [DEBUG] builder.layout_manager:   Layout 7: 'Content with Caption'
+2026-04-09 12:35:13 [DEBUG] builder.layout_manager:   Layout 8: 'Picture with Caption'
+2026-04-09 12:35:13 [DEBUG] builder.layout_manager:   Layout 9: 'Title and Vertical Text'
+2026-04-09 12:35:13 [DEBUG] builder.layout_manager:   Layout 10: 'Vertical Title and Text'
+2026-04-09 12:35:13 [INFO] builder.pptx_builder: Builder initialized: 11 layouts, accent=2E86AB, font=Calibri
+2026-04-09 12:35:13 [INFO] builder.pptx_builder: Building presentation with 12 slides
+2026-04-09 12:35:13 [DEBUG] builder.layout_manager: Matched 'TITLE' to layout index 0 ('Title Slide')
+2026-04-09 12:35:13 [INFO] builder.slide_factory: Created slide 1: TITLE ù 'Team Offsite Agenda'
+2026-04-09 12:35:13 [DEBUG] builder.layout_manager: Matched 'AGENDA' to layout index 1 ('Title and Content')
+2026-04-09 12:35:13 [DEBUG] renderers.content_renderer: Rendered agenda with 7 items
+2026-04-09 12:35:13 [INFO] builder.slide_factory: Created slide 2: AGENDA ù 'Agenda'
+2026-04-09 12:35:13 [DEBUG] builder.layout_manager: Matched 'EXEC_SUMMARY' to layout index 1 ('Title and Content')
+2026-04-09 12:35:13 [DEBUG] renderers.content_renderer: Rendered exec summary with 4 insights
+2026-04-09 12:35:13 [INFO] builder.slide_factory: Created slide 3: EXEC_SUMMARY ù 'Executive Summary'
+2026-04-09 12:35:13 [DEBUG] builder.layout_manager: Matched 'CONTENT_BULLETS' to layout index 1 ('Title and Content')
+2026-04-09 12:35:13 [INFO] builder.slide_factory: Created slide 4: CONTENT_BULLETS ù 'Purpose'
+2026-04-09 12:35:13 [DEBUG] builder.layout_manager: Matched 'STAT_HIGHLIGHT' to layout index 5 ('Title Only')
+2026-04-09 12:35:13 [DEBUG] renderers.content_renderer: Rendered stat highlight with 2 stats
+2026-04-09 12:35:13 [INFO] builder.slide_factory: Created slide 5: STAT_HIGHLIGHT ù 'Schedule'
+2026-04-09 12:35:13 [INFO] builder.slide_factory: Created slide 6: CONTENT_BULLETS ù 'Product Roadmap'
+2026-04-09 12:35:13 [INFO] builder.slide_factory: Created slide 7: CONTENT_BULLETS ù 'Engineering Excellence'
+2026-04-09 12:35:13 [INFO] builder.slide_factory: Created slide 8: CONTENT_BULLETS ù 'Customer Insights'
+2026-04-09 12:35:13 [INFO] builder.slide_factory: Created slide 9: CONTENT_BULLETS ù 'Logistics'
+2026-04-09 12:35:13 [INFO] builder.slide_factory: Created slide 10: CONTENT_BULLETS ù 'Expected Outcomes'
+2026-04-09 12:35:13 [DEBUG] builder.layout_manager: Matched 'SECTION_DIVIDER' to layout index 2 ('Section Header')
+2026-04-09 12:35:13 [INFO] builder.slide_factory: Created slide 11: SECTION_DIVIDER ù 'Summary'
+2026-04-09 12:35:13 [DEBUG] builder.layout_manager: Matched 'KEY_TAKEAWAYS' to layout index 1 ('Title and Content')
+2026-04-09 12:35:13 [DEBUG] renderers.content_renderer: Rendered key takeaways with 5 items
+2026-04-09 12:35:13 [INFO] builder.slide_factory: Created slide 12: KEY_TAKEAWAYS ù 'Key Takeaways'
+2026-04-09 12:35:13 [INFO] builder.pptx_builder: Saved presentation to: outputs/demo_short.pptx (12 slides)
+2026-04-09 12:35:13 [DEBUG] validator.pptx_validator: File integrity check passed: outputs/demo_short.pptx
+2026-04-09 12:35:13 [DEBUG] validator.pptx_validator: Slide count check passed: 12
+2026-04-09 12:35:14 [INFO] validator.pptx_validator: Validation complete: score=1.00, passed=True, errors=0, warnings=0
+2026-04-09 12:35:14 [INFO] pipeline: ============================================================
+2026-04-09 12:35:14 [INFO] pipeline: PIPELINE COMPLETE: outputs/demo_short.pptx (score: 1.00)
+2026-04-09 12:35:14 [INFO] pipeline: ============================================================
+Traceback (most recent call last):
+  File "C:\Users\Dell\OneDrive\Desktop\EZ-Deck\md_to_pptx\main.py", line 272, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Dell\OneDrive\Desktop\EZ-Deck\md_to_pptx\main.py", line 129, in main
+    with Progress(
+         ~~~~~~~~^
+        SpinnerColumn(),
+        ^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        console=console,
+        ^^^^^^^^^^^^^^^^
+    ) as progress:
+    ^
+  File "C:\Users\Dell\AppData\Roaming\Python\Python313\site-packages\rich\progress.py", line 1189, in __exit__
+    self.stop()
+    ~~~~~~~~~^^
+  File "C:\Users\Dell\AppData\Roaming\Python\Python313\site-packages\rich\progress.py", line 1175, in stop
+    self.live.stop()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\Dell\AppData\Roaming\Python\Python313\site-packages\rich\live.py", line 162, in stop
+    with self.console:
+         ^^^^^^^^^^^^
+  File "C:\Users\Dell\AppData\Roaming\Python\Python313\site-packages\rich\console.py", line 870, in __exit__
+    self._exit_buffer()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Dell\AppData\Roaming\Python\Python313\site-packages\rich\console.py", line 826, in _exit_buffer
+    self._check_buffer()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Dell\AppData\Roaming\Python\Python313\site-packages\rich\console.py", line 2038, in _check_buffer
+    self._write_buffer()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Dell\AppData\Roaming\Python\Python313\site-packages\rich\console.py", line 2074, in _write_buffer
+    legacy_windows_render(buffer, LegacyWindowsTerm(self.file))
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\AppData\Roaming\Python\Python313\site-packages\rich\_windows_renderer.py", line 17, in legacy_windows_render
+    term.write_styled(text, style)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Dell\AppData\Roaming\Python\Python313\site-packages\rich\_win32_console.py", line 441, in write_styled
+    self.write_text(text)
+    ~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Dell\AppData\Roaming\Python\Python313\site-packages\rich\_win32_console.py", line 402, in write_text
+    self.write(text)
+    ~~~~~~~~~~^^^^^^
+  File "C:\Program Files\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2807' in position 0: character maps to <undefined>
